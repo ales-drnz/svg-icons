@@ -21,7 +21,7 @@ Every PNG is rendered from the matching SVG with `rsvg-convert -w 96 -h 96`. The
 | <img src="png/hard-drive.png" width="32"> | `hard-drive` | `#8B5CF6` | | <img src="png/terminal.png" width="32"> | `terminal` | `#22C55E` |
 | <img src="png/key-round.png" width="32"> | `key-round` | `#EAB308` | | <img src="png/triangle-alert.png" width="32"> | `triangle-alert` | `#DC2626` |
 | <img src="png/layers.png" width="32"> | `layers` | `#6366F1` | | <img src="png/webhook.png" width="32"> | `webhook` | `#06B6D4` |
-| | | | | <img src="png/wrench.png" width="32"> | `wrench` | `#64748B` |
+| <img src="png/media-session.png" width="32">  | `media-session` | `#D946EF` | | <img src="png/wrench.png" width="32"> | `wrench` | `#64748B` |
 | | | | | <img src="png/zap.png" width="32"> | `zap` | `#F59E0B` |
 
 ## Usage
